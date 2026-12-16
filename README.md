@@ -1,6 +1,8 @@
 # Audit of CAIN-42 V13: was the gain discovery, or a weak baseline?
 
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external scientific replications: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
+
+Nobody outside the project has repeated this study yet. Across the project: 1 signed and published external reproduction ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine only; run output not public yet) and 0 independent scientific replications.
 
 **V13's learning makes each search cheaper, but on these test sets it does not earn back what the learning costs.** Against a baseline that also removes duplicate programs and spends the same total operations, V13 shows no reliable advantage in any of its three domains. One planned test, on grids, did pass under V13's own looser budget rule.
 
