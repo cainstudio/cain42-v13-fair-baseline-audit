@@ -1,0 +1,12 @@
+0 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+1 [] 42345
+2 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+3 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+4 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+5 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+6 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+7 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+8 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+9 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+10 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+11 ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025

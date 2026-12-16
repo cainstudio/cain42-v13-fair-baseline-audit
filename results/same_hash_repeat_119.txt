@@ -1,0 +1,8 @@
+hash 0, try 1: ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+hash 0, try 2: [] 42345
+hash 0, try 3: [] 42345
+hash 0, try 4: ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+hash 0, try 5: ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+hash 0, try 6: ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025
+hash 0, try 7: ["('drop_first_tok', ('lower', '$0'))"] 41442
+hash 0, try 8: ["('first_tok', ('drop_first_tok', ('lower', '$0')))"] 41025

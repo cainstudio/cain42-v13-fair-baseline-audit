@@ -1,0 +1,4 @@
+StrEditDSL G3_IMPROVED_DISC 70.3% - OE_SPEND_G3 70.9%: -0.006 [-0.033, +0.027] families 3W/8L p 0.227 (uncorrected) | total operations learned/control 1.000
+StrEditDSL G5_COMPOUND 70.7% - OE_SPEND_G5 73.6%: -0.029 [-0.058, -0.006] families 2W/10L p 0.039 (uncorrected) | total operations learned/control 1.000
+Grid2DDSL G6_ZERO_SHOT 70.6% - OE_SPEND_G6 77.6%: -0.069 [-0.148, +0.010] families 8W/13L p 0.383 (uncorrected) | total operations learned/control 1.000
+LogicCircDSL G6_ZERO_SHOT 4.8% - OE_SPEND_G6 2.3%: +0.025 [+0.002, +0.058] families 4W/0L p 0.125 (uncorrected) | total operations learned/control 1.000

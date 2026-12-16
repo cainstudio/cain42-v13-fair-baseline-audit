@@ -1,0 +1,4 @@
+StrEditDSL G3_IMPROVED_DISC: learning is 38% of V13 operations; control limit 4669 with it, 1979 without; without it 70.3% - 51.3% = +0.190 [+0.117, +0.265] 21W/1L p 0.000 (uncorrected)
+StrEditDSL G5_COMPOUND: learning is 63% of V13 operations; control limit 10996 with it, 2125 without; without it 70.7% - 55.1% = +0.156 [+0.092, +0.222] 20W/0L p 0.000 (uncorrected)
+Grid2DDSL G6_ZERO_SHOT: learning is 58% of V13 operations; control limit 11934 with it, 2287 without; without it 70.6% - 59.8% = +0.108 [+0.046, +0.184] 16W/3L p 0.004 (uncorrected)
+LogicCircDSL G6_ZERO_SHOT: learning is 39% of V13 operations; control limit 5519 with it, 3039 without; without it 4.8% - 2.3% = +0.025 [+0.002, +0.058] 4W/0L p 0.125 (uncorrected)

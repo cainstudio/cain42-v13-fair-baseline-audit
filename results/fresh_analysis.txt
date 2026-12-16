@@ -1,0 +1,45 @@
+all-zero evaluator weights: 4 of 20
+
+StrEditDSL
+  G0_OE_ONLY         solved  70.8% wrong   1.4% ops/task   1656  no-overlap solved  69.9% (n=952)
+  G3_IMPROVED_DISC   solved  70.3% wrong   1.6% ops/task   2116  no-overlap solved  69.7% (n=952)
+  PLAIN_EQ_G3        solved  33.8% wrong   1.4% ops/task   2098  no-overlap solved  37.1% (n=952)
+  OE_EQ_G3           solved  70.8% wrong   1.4% ops/task   1656  no-overlap solved  69.9% (n=952)
+  HAND_EQ_G3         solved  61.2% wrong   1.0% ops/task   1607  no-overlap solved  61.1% (n=952)
+  G5_COMPOUND        solved  70.7% wrong   1.6% ops/task   3725  no-overlap solved  70.0% (n=952)
+  PLAIN_EQ_G5        solved  49.8% wrong   1.4% ops/task   2486  no-overlap solved  50.8% (n=952)
+  OE_EQ_G5           solved  70.8% wrong   1.4% ops/task   1858  no-overlap solved  69.9% (n=952)
+  HAND_EQ_G5         solved  61.2% wrong   1.0% ops/task   1932  no-overlap solved  61.1% (n=952)
+
+Grid2DDSL
+  G0_OE_ONLY         solved  61.9% wrong  10.9% ops/task   1313  no-overlap solved  59.6% (n=815)
+  G6_NO_META_EVAL    solved  70.9% wrong  10.1% ops/task   2522  no-overlap solved  69.3% (n=815)
+  G6_ZERO_SHOT       solved  70.6% wrong  10.4% ops/task   2664  no-overlap solved  69.1% (n=815)
+  PLAIN_EQ_G6        solved  57.7% wrong   9.0% ops/task   1394  no-overlap solved  55.1% (n=815)
+  OE_EQ_G6           solved  61.9% wrong  10.9% ops/task   1315  no-overlap solved  59.6% (n=815)
+  HAND_EQ_G6         solved  70.2% wrong   8.9% ops/task   1293  no-overlap solved  68.6% (n=815)
+
+LogicCircDSL
+  G0_OE_ONLY         solved   2.3% wrong  34.1% ops/task   2408  no-overlap solved   2.5% (n=809)
+  G6_NO_META_EVAL    solved   4.8% wrong  44.4% ops/task   3529  no-overlap solved   5.1% (n=809)
+  G6_ZERO_SHOT       solved   4.8% wrong  44.4% ops/task   3969  no-overlap solved   5.1% (n=809)
+  PLAIN_EQ_G6        solved   2.3% wrong  25.2% ops/task   3213  no-overlap solved   2.5% (n=809)
+  OE_EQ_G6           solved   2.3% wrong  35.3% ops/task   3022  no-overlap solved   2.5% (n=809)
+  HAND_EQ_G6         solved   9.0% wrong  38.9% ops/task   3361  no-overlap solved   8.7% (n=809)
+
+planned tests
+  T1 StrEditDSL G3_IMPROVED_DISC - OE_EQ_G3: -0.006 [-0.033, +0.030] families 3W/8L Holm p 0.4531 | seeds 8W/6L p 0.7905 => NOT SHOWN
+  T2 StrEditDSL G5_COMPOUND - OE_EQ_G5: -0.001 [-0.026, +0.033] families 3W/8L Holm p 0.4531 | seeds 7W/5L p 0.7744 => NOT SHOWN
+  T3 Grid2DDSL G6_ZERO_SHOT - OE_EQ_G6: +0.088 [+0.032, +0.157] families 15W/3L Holm p 0.0302 | seeds 18W/0L p 7.629e-06 => SURVIVES
+  T4 LogicCircDSL G6_ZERO_SHOT - OE_EQ_G6: +0.025 [+0.002, +0.058] families 4W/0L Holm p 0.3750 | seeds 14W/0L p 0.0001221 => NOT SHOWN
+descriptive
+  StrEditDSL G3_IMPROVED_DISC - PLAIN_EQ_G3: +0.364 [+0.247, +0.486] families 24W/1L
+  StrEditDSL G5_COMPOUND - PLAIN_EQ_G5: +0.209 [+0.122, +0.301] families 21W/1L
+  Grid2DDSL G6_ZERO_SHOT - PLAIN_EQ_G6: +0.130 [+0.056, +0.219] families 16W/3L
+  LogicCircDSL G6_ZERO_SHOT - PLAIN_EQ_G6: +0.025 [+0.002, +0.058] families 4W/0L
+  StrEditDSL G5_COMPOUND - G3_IMPROVED_DISC: +0.005 [-0.002, +0.013] families 4W/2L
+  LogicCircDSL G6_ZERO_SHOT - G6_NO_META_EVAL: +0.000 [+0.000, +0.000] families 0W/0L
+  Grid2DDSL G6_ZERO_SHOT - G6_NO_META_EVAL: -0.002 [-0.012, +0.005] families 1W/2L
+  StrEditDSL G5_COMPOUND - HAND_EQ_G5: +0.095 [+0.023, +0.180] families 8W/7L
+  Grid2DDSL G6_ZERO_SHOT - HAND_EQ_G6: +0.005 [-0.024, +0.037] families 10W/7L
+  LogicCircDSL G6_ZERO_SHOT - HAND_EQ_G6: -0.042 [-0.137, +0.036] families 2W/2L
