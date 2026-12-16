@@ -2,7 +2,7 @@
 
 AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
-Nobody outside the project has repeated this study yet. Across the project: 1 signed and published external reproduction ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine only; run output not public yet) and 0 independent scientific replications.
+This is an internal study. External verification of CAIN-42: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine; run output not public yet). Neither covered this study.
 
 **V13's learning makes each search cheaper, but on these test sets it does not earn back what the learning costs.** Against a baseline that also removes duplicate programs and spends the same total operations, V13 shows no reliable advantage in any of its three domains. One planned test, on grids, did pass under V13's own looser budget rule.
 
